@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "compatibility_date": "2025-04-28",
+  "main": "src/index.ts",
+  "name": "cf-worker-demo",
+  "observability": {
+    "enabled": true
+  },
+  "placement": {
+    "mode": "smart"
+  },
+  "preview_urls": false,
+  "vars": {
+    "ENVIRONMENT": "production"
+  },
+  "compatibility_flags": ["nodejs_compat"]
+}

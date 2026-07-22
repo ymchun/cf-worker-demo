@@ -1,0 +1,13 @@
+{
+  "enableFiletypes": ["sh"],
+  "ignorePaths": [
+    ".vscode/**",
+    "node_modules",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    "worker-configuration.d.ts"
+  ],
+  "version": "0.2",
+  "words": ["commitlintrc", "lintstagedrc"]
+}

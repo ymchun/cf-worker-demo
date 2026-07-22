@@ -1,0 +1,30 @@
+{
+  "!(*package).json": [
+    "pnpm prettier --no-error-on-unmatched-pattern --parser json --write",
+    "pnpm cspell --no-must-find-files"
+  ],
+  "*.css": ["pnpm prettier --no-error-on-unmatched-pattern --parser css --write", "pnpm cspell --no-must-find-files"],
+  "*.jsonc": [
+    "pnpm prettier --no-error-on-unmatched-pattern --parser json --write",
+    "pnpm cspell --no-must-find-files"
+  ],
+  "*.md": [
+    "pnpm prettier --no-error-on-unmatched-pattern --parser markdown --write",
+    "pnpm cspell --no-must-find-files"
+  ],
+  "*.sh": "pnpm cspell --no-must-find-files",
+  "*.{jsonnet,libsonnet}": [
+    "jsonnetfmt --comment-style h --indent 2 --max-blank-lines 1 --string-style s --in-place --pad-arrays --pad-objects --sort-imports",
+    "pnpm cspell --no-must-find-files"
+  ],
+  "*.{ts,tsx}": [
+    "pnpm eslint --fix --rule \"no-console: ['error', { allow: ['info', 'warn', 'error'] }]\"",
+    "pnpm prettier --write --no-error-on-unmatched-pattern",
+    "pnpm cspell --no-must-find-files"
+  ],
+  "*.{yaml,yml}": [
+    "pnpm prettier --no-error-on-unmatched-pattern --parser yaml --write",
+    "pnpm cspell --no-must-find-files"
+  ],
+  "package.json": "pnpm sort-package-json"
+}
